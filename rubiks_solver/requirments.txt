@@ -1,0 +1,7 @@
+# Required Python Packages
+pygame==2.5.0
+numpy==1.23.5
+
+# Optional (for future enhancements)
+# kociemba==1.2.1  # Advanced solver algorithm
+# opencv-python==4.8.0  # For AR visualization
